@@ -73,8 +73,6 @@ Fall 2021
 ## Software Setup 
 ### Software on the Mbed LPC1768 
 * Thread x 
-
-
 ### Software Setup on the Raspberry Pi 4 
 
 
