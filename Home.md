@@ -55,7 +55,7 @@ Fall 2021
 | left motor red | B01 |
 
 * Step 3: Adafruit BLE Module   
-![Dual H Bridge Driver] (/../../issues/1)  
+[#1] (/../../issues/1)  
 | Mbed LPC1768	| Adafruit BLE | 5V External Power Supply | 
 | ------ | ------------| ------------------------ |
 | GND |	GND | GND | 
