@@ -2,21 +2,17 @@
 ### by Kelly Lord and Thomas Talbot 
 ### ECE4180-B Fall 2021
 ### Demonstration Video: 
-
-### Introduction 
-
-
 ### Description
 
 * We built a Bluetooth-controlled vehicle with blind-spot detection, horn, LED light features, and a backup camera. The Adafruit BLE Module sends commands to the Mbed microcontroller to control a car built using the robot wheels and assembly in the 4180 parts kit. 
 
 * The dual H-bridge drives the car wheels (with DC motors). 
-* The class D amplifier, speaker, and microSD card **(or the flash on Mbed)** will be used to play horn tones. 
-* Two RGB LEDs on the left and right sides of the robot will serve as turn signals, headlights, and blind spot indicators. 
-* Two LiDAR sensors will be placed on the left and right-hand side of the car. An RGB LED that will light up orange when objects are detected within a certain threshold creating a blind-spot detection mechanism. 
-* The "Adafruit Bluefruit BLE" mobile app will be used to control the robot according to the following control table. 
+* The class D amplifier, speaker, and microSD card **(or the flash on Mbed)** are used to play horn tones. 
+* Two RGB LEDs on the left and right sides of the car serve as turn signals, headlights, and blind spot indicators. 
+* Two LiDAR sensors placed on the left and right sides of the car. An RGB LED that will light up orange when objects are detected within a certain threshold creating a blind-spot detection mechanism. 
+* The "Adafruit Bluefruit BLE" mobile app controls the robot according to the following control table. 
 
-| Adafruit Control Pannel | Function |
+| Adafruit Control Panel | Function |
 | ----------------- | -------- |
 | Button 1 'B1' | Honk the horn |
 | Button 2 'B2' | Turn on the front RGB LEDs headlights (white) | 
@@ -26,18 +22,18 @@
 | Left Arrow 'B7' | Turn the car to the left and flash the left RBG LED (red) | 
 | Right Arrow 'B8' | turn the car to the right and flash the right RGG LED (red) | 
 
-* The Raspberry Pi 4 will connect to the mbed over a USB serial port. and the Raspberry Pi Camera v2 connects to the Pi 4 via the CSI interface. 
-* The Pi Camera will face backward on the car and connect to the Pi 4 via the CSI interface. When the user selects the down arrow on the Adafruit BLE control pannel, the Pi Camera will display a 5 second video of the car’s rear surroundings on a remote desktop screen over VNC viewer.  
+* The Raspberry Pi 4 connects to the Mbed over a USB serial port.
+* The Pi Camera will face backward on the car and connect to the Pi 4 via the CSI interface. When the user selects the down arrow on the Adafruit BLE control panel, the Pi Camera will display a 5 second video of the car’s rear surroundings on a remote desktop screen over VNC viewer.  
 
 # Hardware Setup 
 
-# Hookup Guide
+# Hookup Guide for the Mbed LPC1768
 
-* Assemble the Robot from the 4180 parts kit according to the tutorial at: https://www.youtube.com/watch?v=aJRYTqZu5OE
+* Step 1: Assemble the Robot from the 4180 parts kit according to the tutorial at: https://www.youtube.com/watch?v=aJRYTqZu5OE
 
-* Dual H-Bridge Motor Driver Hookup 
+* Step 2: Dual H-Bridge Motor Driver Hookup 
 
-|  Mbed Pin | Dual H-bridge Pin | 5V External Power Supply | 
+|  Mbed LPC1768 Pin | Dual H-bridge Pin | 5V External Power Supply | 
 | ------------- | ------------- | -------------------------- |
 | p21  | PWMA  |
 |  p5 | AIN1  |
@@ -57,9 +53,9 @@
 | left motor black | B02 |
 | left motor red | B01 |
 
-* Adafruit BLE Module 
+* Step 3: Adafruit BLE Module 
 
-| mbed	| Adafruit BLE | 5V External Power Supply | 
+| Mbed LPC1768	| Adafruit BLE | 5V External Power Supply | 
 | ------ | ------------| ------------------------ |
 | GND |	GND | GND | 
 | |	Vin (3.3-16V) | 5V DC | 
@@ -67,6 +63,19 @@
 | Gnd |	CTS |
 | p27 (Serial RX) | TXO |
 | p28 (Serial TX) | RXI |
+
+# Hookup Guide for the Raspberry Pi 4 
+
+
+# Software Setup 
+# Software on the Mbed LPC1768 
+## Thread x 
+
+
+#Software Setup on the Raspberry Pi 4 
+
+
+
 
 
 
