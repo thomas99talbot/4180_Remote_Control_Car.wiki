@@ -1,7 +1,7 @@
 # Bluetooth Remote Controlled Car 
 by Kelly Lord and Thomas Talbot 
-\n ECE4180-B 
-\n Fall 2021
+ECE4180-B 
+Fall 2021
 ## Demonstration Video: 
 ## Description
 
