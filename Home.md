@@ -23,20 +23,23 @@
 
 |  mbed Pin | Dual H-bridge Pin |
 | ------------- | ------------- |
-|   | PWMA  |
-|   | AIN1  |
-| | AIN2 |
-| | STBY | 
-| | BIN1 |
-| | BIN2 | 
-| | PWMB |
-| | GND |
-| | VM |
-| | VCC | 
-| | A01 |
-| | A02 |
-| | B02 |
-| | B01 |
+| p21  | PWMA  |
+|  p5 | AIN1  |
+| p6| AIN2 |
+| Vout (3.3V) | STBY | 
+| p7 | BIN1 |
+| p8 | BIN2 | 
+| p22 | PWMB |
+| GND | GND |
+| Battery 5V | VM |
+| Vout (3.3V) | VCC | 
+
+| Motor lead attachments | Dual H-bridge Pin 
+| ------------------------ | ----------------- | 
+| right motor red | A01 |
+| right motor black| A02 |
+| left motor red | B02 |
+| left motor black | B01 |
 
 
 	
