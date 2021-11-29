@@ -8,11 +8,27 @@
 
 ### Description
 
-* We built a Bluetooth-controlled vehicle with blind-spot detection, horn, LED light features, and a backup camera. The Adafruit BLE Module will send commands to the Mbed microcontroller to control a car built using the robot wheels and assembly in the 4180 parts kit. We used a dual H-bridge to drive the car wheels (with RC servos). The class D amplifier, speaker, and microSD card (or the flash on Mbed) will be used to play horn tones. 
+* We built a Bluetooth-controlled vehicle with blind-spot detection, horn, LED light features, and a backup camera. The Adafruit BLE Module will send commands to the Mbed microcontroller to control a car built using the robot wheels and assembly in the 4180 parts kit. 
+* We used a dual H-bridge to drive the car wheels (with DC motors). 
+* The class D amplifier, speaker, and microSD card (or the flash on Mbed) will be used to play horn tones. 
+* RGB LEDs on the left and right sides of the robot will serve as turn signals, headlights, and blind spot indicators. 
+* Two LiDAR sensors will be placed on the left and right-hand side of the car. An RGB LED that will light up orange when objects are detected within a certain threshold creating a blind-spot detection mechanism. 
+*The "Adafruit Bluefruit BLE" mobile app will be used to control the robot according to the following control table. 
 
-* RGB LEDs on the left and right sides of the robot will serve as turn signals and headlights. Two LiDAR sensors will be placed on the left and right-hand side of the car with the RGB LED that will light up orange when objects are detected within a certain threshold creating a blind-spot detection mechanism. A Pi camera and raspberry Pi Zero W will be connected to the Mbed over a serial port.	
+| Adafruit Control Pannel | Function |
+| ----------------- | -------- |
+| Button 1 'B1' | Honk the horn |
+| Button 2 'B2' | Turn on the front RGB LEDs headlights (white) | 
+| Button 3 'B3'| Apply Brakes - slow down the motor speed and turn on the red brake-lights | 
+| Up Arrow 'B5' | Increase speed of the motors |
+| Down Arrow 'B6' | Decrease the speed of the motors and engage the back up camera |
+| Left Arrow 'B7' | Turn the car to the left and flash the left RBG LED (red) | 
+| Right Arrow 'B8' | turn the car to the right and flash the right RGG LED (red) | 
 
-*The Adafruit Bluetooth phone app will be used to control the robot. The forward arrow will drive the robot forward at an increasing speed, the down arrow will move the robot backward at a decreasing speed. The left arrow turns the robot left (by driving one wheel forward and another wheel in reverse) and simultaneously flashes the left turning LED. The right arrow turns the robot to the right and simultaneously flashes the right turning LED. Button ‘1’ on the app will honk the horn on the car. Button ‘2’ will turn on the front white LED headlights. Button ‘3’ will serve as the brake (decreasing the speed of the robot by a fixed amount each time the button is pressed). When button ‘3’ is pressed, the back red LED brake lights will turn on. 
+| 
+The forward arrow will drive the robot forward at an increasing speed, the down arrow will move the robot backward at a decreasing speed. The left arrow turns the robot left (by driving one wheel forward and another wheel in reverse) and simultaneously flashes the left turning LED. 
+
+The right arrow turns the robot to the right and simultaneously flashes the right turning LED. Button ‘1’ on the app will honk the horn on the car. Button ‘2’ will turn on the front white LED headlights. Button ‘3’ will serve as the brake (decreasing the speed of the robot by a fixed amount each time the button is pressed). When button ‘3’ is pressed, the back red LED brake lights will turn on. 
 	
 * The Pi Camera will face backward on the car. When the user selects the down arrow to put the car in reverse, the Pi Camera will display a 5 second video of the car’s rear surroundings on a remote desktop screen over VNC viewer.  
 
