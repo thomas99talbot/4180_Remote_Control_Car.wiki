@@ -34,28 +34,30 @@ Fall 2021
 
 * Step 2: Dual H-Bridge Motor Driver Hookup 
 ![Dual H-Bridge Motor Driver](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/DualHBridge.png)  
+
 |  Mbed LPC1768 Pin | Dual H-bridge Pin | 5V External Power Supply | 
 | ------------- | ------------- | -------------------------- |
-| p21  | PWMA  |
-|  p5 | AIN1  |
-| p6| AIN2 |
-| Vout (3.3V) | STBY | 
-| p7 | BIN1 |
-| p8 | BIN2 | 
-| p22 | PWMB |
+| p21  | PWMA | |
+|  p5 | AIN1 | |
+| p6| AIN2 | |
+| Vout (3.3V) | STBY | |
+| p7 | BIN1 | |
+| p8 | BIN2 | |
+| p22 | PWMB | |
 | GND | GND | GND |
 | | VM | 5V DC |
-| Vout (3.3V) | VCC | 
+| Vout (3.3V) | VCC | |
 
-| Motor lead attachments | Dual H-bridge Pin 
+| Motor lead attachments | Dual H-bridge Pin |
 | ------------------------ | ----------------- | 
-| right motor red | A01 |
-| right motor black| A02 |
-| left motor black | B02 |
-| left motor red | B01 |
+| right motor red | A01 | 
+| right motor black| A02 | 
+| left motor black | B02 | 
+| left motor red | B01 | 
 
 * Step 3: Adafruit BLE Module   
 ![Adafruit Bluetooth Module](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/Bluefruit.png)  
+ 
 | Mbed LPC1768	| Adafruit BLE | 5V External Power Supply | 
 | ------ | ------------| ------------------------ |
 | GND |	GND | GND | 
