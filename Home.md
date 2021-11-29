@@ -1,8 +1,8 @@
 # Bluetooth Remote Controlled Car 
-### by Kelly Lord and Thomas Talbot 
-### ECE4180-B Fall 2021
-### Demonstration Video: 
-### Description
+by Kelly Lord and Thomas Talbot 
+ECE4180-B Fall 2021
+## Demonstration Video: 
+## Description
 
 * We built a Bluetooth-controlled vehicle with blind-spot detection, horn, LED light features, and a backup camera. The Adafruit BLE Module sends commands to the Mbed microcontroller to control a car built using the robot wheels and assembly in the 4180 parts kit. 
 
@@ -25,9 +25,9 @@
 * The Raspberry Pi 4 connects to the Mbed over a USB serial port.
 * The Pi Camera will face backward on the car and connect to the Pi 4 via the CSI interface. When the user selects the down arrow on the Adafruit BLE control panel, the Pi Camera will display a 5 second video of the car’s rear surroundings on a remote desktop screen over VNC viewer.  
 
-# Hardware Setup 
+## Hardware Setup 
 
-# Hookup Guide for the Mbed LPC1768
+### Hookup Guide for the Mbed LPC1768
 
 * Step 1: Assemble the Robot from the 4180 parts kit according to the tutorial at: https://www.youtube.com/watch?v=aJRYTqZu5OE
 
@@ -64,15 +64,15 @@
 | p27 (Serial RX) | TXO |
 | p28 (Serial TX) | RXI |
 
-# Hookup Guide for the Raspberry Pi 4 
+### Hookup Guide for the Raspberry Pi 4 
 
 
-# Software Setup 
-# Software on the Mbed LPC1768 
-## Thread x 
+## Software Setup 
+### Software on the Mbed LPC1768 
+* Thread x 
 
 
-#Software Setup on the Raspberry Pi 4 
+### Software Setup on the Raspberry Pi 4 
 
 
 
