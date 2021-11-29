@@ -8,10 +8,11 @@
 
 ### Description
 
-* We built a Bluetooth-controlled vehicle with blind-spot detection, horn, LED light features, and a backup camera. The Adafruit BLE Module will send commands to the Mbed microcontroller to control a car built using the robot wheels and assembly in the 4180 parts kit. 
-* We used a dual H-bridge to drive the car wheels (with DC motors). 
-* The class D amplifier, speaker, and microSD card (or the flash on Mbed) will be used to play horn tones. 
-* RGB LEDs on the left and right sides of the robot will serve as turn signals, headlights, and blind spot indicators. 
+* We built a Bluetooth-controlled vehicle with blind-spot detection, horn, LED light features, and a backup camera. The Adafruit BLE Module sends commands to the Mbed microcontroller to control a car built using the robot wheels and assembly in the 4180 parts kit. 
+
+* The dual H-bridge drives the car wheels (with DC motors). 
+* The class D amplifier, speaker, and microSD card **(or the flash on Mbed)** will be used to play horn tones. 
+* Two RGB LEDs on the left and right sides of the robot will serve as turn signals, headlights, and blind spot indicators. 
 * Two LiDAR sensors will be placed on the left and right-hand side of the car. An RGB LED that will light up orange when objects are detected within a certain threshold creating a blind-spot detection mechanism. 
 * The "Adafruit Bluefruit BLE" mobile app will be used to control the robot according to the following control table. 
 
@@ -36,7 +37,7 @@
 
 * Dual H-Bridge Motor Driver Hookup 
 
-|  Mbed Pin | Dual H-bridge Pin | 5V External Battery Supply | 
+|  Mbed Pin | Dual H-bridge Pin | 5V External Power Supply | 
 | ------------- | ------------- | -------------------------- |
 | p21  | PWMA  |
 |  p5 | AIN1  |
