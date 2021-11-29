@@ -21,8 +21,8 @@
 
 * Dual H-Bridge Motor Driver Hookup 
 
-|  mbed Pin | Dual H-bridge Pin |
-| ------------- | ------------- |
+|  mbed Pin | Dual H-bridge Pin | 5V External Battery Supply | 
+| ------------- | ------------- | -------------------------- |
 | p21  | PWMA  |
 |  p5 | AIN1  |
 | p6| AIN2 |
@@ -30,8 +30,8 @@
 | p7 | BIN1 |
 | p8 | BIN2 | 
 | p22 | PWMB |
-| GND | GND |
-| Battery 5V | VM |
+| GND | GND | GND |
+| | VM | 5V DC |
 | Vout (3.3V) | VCC | 
 
 | Motor lead attachments | Dual H-bridge Pin 
@@ -40,6 +40,19 @@
 | right motor black| A02 |
 | left motor black | B02 |
 | left motor red | B01 |
+
+* Adafruit BLE Module 
+
+| mbed	| Adafruit BLE | 5V External Power Supply | 
+| ------ | ------------| ------------------------ |
+| GND |	GND | GND | 
+| |	Vin (3.3-16V) | 5V DC | 
+| nc |	RTS |
+| Gnd |	CTS |
+| p27 (Serial RX) | TXO |
+| p28 (Serial TX) | RXI |
+
+
 
 
 	
