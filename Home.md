@@ -33,7 +33,7 @@ Fall 2021
 * Step 1: Assemble the Robot from the 4180 parts kit according to the tutorial at: https://www.youtube.com/watch?v=aJRYTqZu5OE
 
 * Step 2: Dual H-Bridge Motor Driver Hookup 
-![Dual H-Bridge Motor Driver](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/DualHBridge.png)
+![Dual H-Bridge Motor Driver](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/DualHBridge.png)  
 |  Mbed LPC1768 Pin | Dual H-bridge Pin | 5V External Power Supply | 
 | ------------- | ------------- | -------------------------- |
 | p21  | PWMA  |
@@ -55,7 +55,7 @@ Fall 2021
 | left motor red | B01 |
 
 * Step 3: Adafruit BLE Module   
-![Adafruit Bluetooth Module](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/Bluefruit.png) 
+![Adafruit Bluetooth Module](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/Bluefruit.png)  
 | Mbed LPC1768	| Adafruit BLE | 5V External Power Supply | 
 | ------ | ------------| ------------------------ |
 | GND |	GND | GND | 
