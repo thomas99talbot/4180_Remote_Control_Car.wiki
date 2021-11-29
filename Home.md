@@ -38,8 +38,8 @@
 | ------------------------ | ----------------- | 
 | right motor red | A01 |
 | right motor black| A02 |
-| left motor red | B02 |
-| left motor black | B01 |
+| left motor black | B02 |
+| left motor red | B01 |
 
 
 	
