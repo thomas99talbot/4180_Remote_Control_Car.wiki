@@ -55,7 +55,7 @@ Fall 2021
 | left motor red | B01 |
 
 * Step 3: Adafruit BLE Module   
-![Dual H Bridge] (https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/Bluefruit.png)  
+![](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/Bluefruit.png) 
 | Mbed LPC1768	| Adafruit BLE | 5V External Power Supply | 
 | ------ | ------------| ------------------------ |
 | GND |	GND | GND | 
