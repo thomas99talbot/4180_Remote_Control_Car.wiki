@@ -26,6 +26,30 @@ Fall 2021
 * The Raspberry Pi 4 connects to the Mbed over a USB serial port.
 * The Pi Camera will face backward on the car and connect to the Pi 4 via the CSI interface. When the user selects the down arrow on the Adafruit BLE control panel, the Pi Camera will display a 5 second video of the car’s rear surroundings on a remote desktop screen over VNC viewer.  
 ## Parts List 
+
+| Part | Quantity | 
+| ---- | ------- | 
+| Mbed LPC1678 | 1 | 
+| 4180 Robot Kit | 1 | 
+| VL53L0X ToF Sensors | 2 |
+| RGB LEDS | 2 |
+| Speaker | 1 | 
+| Class D Audio Amplifier | 1 | 
+| Adafruit BLE Module | 1 | 
+| **Micro SD Card** | 1 | 
+| Dual H Bridge Motor Driver | 1 | 
+| DC Motor (to drive wheels) | 2 | 
+| AAA Batteries | 4 |
+| Anker Portable Charger | 1 | 
+| USB A to USB C cable | 1 | 
+| USB - to USB -  cable | 1 | 
+| jumper wires for mbed connections | ~25 | 
+| Raspberry Pi 4 | 1 | 
+| Pi Camera Module 2 | 1 | 
+
+
+
+
 ## Hardware Setup 
 
 ### Mbed LPC1768 Schematic
