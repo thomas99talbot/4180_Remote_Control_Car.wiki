@@ -30,8 +30,9 @@ Fall 2021
 | Part | Quantity | 
 | ---- | ------- | 
 | Mbed LPC1678 | 1 | 
-| 4180 Robot Kit | 1 | 
-| VL53L0X ToF Sensors | 2 |
+|[Robot Shadow Chasis](https://www.sparkfun.com/products/13301) | 1 | 
+|[65mm Rubber Robot Wheels](https://www.sparkfun.com/products/13259)
+|[VL53L0X ToF Distance Sensors](https://www.adafruit.com/product/3317?gclid=Cj0KCQiAkZKNBhDiARIsAPsk0WjhluM8as9fckdYbHN2cLerca1Xcc_HjGisVqBdcyto2y1z2tljY9oaAvf_EALw_wcB) | 2 |
 | RGB LEDs | 2 |
 | Speaker | 1 | 
 | Class D Audio Amplifier | 1 | 
