@@ -9,38 +9,38 @@ Fall 2021
 
 * The dual H-bridge drives the car wheels (with DC motors). 
 * The class D amplifier, speaker, and microSD card **(or the flash on Mbed)** are used to play horn tones. 
-* Two RGB LEDs on the left and right sides of the car serve as turn signals, headlights, and blind spot indicators. 
-* Two LiDAR sensors placed on the left and right sides of the car. An RGB LED that will light up orange when objects are detected within a certain threshold creating a blind-spot detection mechanism. 
+* Two RGB LEDs on the left and right sides of the car serve as turn signals, headlights, and blind-spot indicators. 
+* Two LiDAR sensors placed on the left and right sides of the car. An RGB LED that will light up orange when objects are detected within a certain threshold creates a blind-spot detection mechanism. 
 * The "Adafruit Bluefruit BLE" mobile app controls the robot according to the following control table. 
 
 | Adafruit Control Panel | Function |
 | ----------------- | -------- |
 | Button 1 'B1' | Honk the horn |
 | Button 2 'B2' | Turn on the front RGB LEDs headlights (white) | 
-| Button 3 'B3'| Apply Brakes - slow down the motor speed and turn on the red brake-lights | 
+| Button 3 'B3'| Apply Brakes - slow down the motor speed and turn on the red brake lights | 
 | Up Arrow 'B5' | Increase speed of the motors |
 | Down Arrow 'B6' | Decrease the speed of the motors and engage the back up camera |
 | Left Arrow 'B7' | Turn the car to the left and flash the left RBG LED (red) | 
 | Right Arrow 'B8' | turn the car to the right and flash the right RGG LED (red) | 
 
 * The Raspberry Pi 4 connects to the Mbed over a USB serial port.
-* The Pi Camera will face backward on the car and connect to the Pi 4 via the CSI interface. When the user selects the down arrow on the Adafruit BLE control panel, the Pi Camera will display a 5 second video of the car’s rear surroundings on a remote desktop screen over VNC viewer.  
+* The Pi Camera will face backward on the car and connect to the Pi 4 via the CSI interface. When the user selects the down arrow on the Adafruit BLE control panel, the Pi Camera will display a 5-second video of the car’s rear surroundings on a remote desktop screen over VNC viewer.  
 ## Parts List 
 
 | Part | Quantity | 
 | ---- | ------- | 
-| Mbed LPC1678 | 1 | 
+|[mbed LPC1678](https://os.mbed.com/platforms/mbed-LPC1768/) | 1 | 
 |[Robot Shadow Chasis](https://www.sparkfun.com/products/13301) | 1 | 
 |[65mm Rubber Robot Wheels](https://www.sparkfun.com/products/13259)| 1 |
 |[VL53L0X ToF Distance Sensors](https://www.adafruit.com/product/3317?gclid=Cj0KCQiAkZKNBhDiARIsAPsk0WjhluM8as9fckdYbHN2cLerca1Xcc_HjGisVqBdcyto2y1z2tljY9oaAvf_EALw_wcB) | 2 |
-| RGB LEDs | 2 |
-| Speaker | 1 | 
-| Class D Audio Amplifier | 1 | 
-| Adafruit BLE Module | 1 | 
+|[RGB LED](https://www.sparkfun.com/products/105)| 2 |
+|[Speaker](https://www.sparkfun.com/products/11089)| 1 | 
+|[Class D Audio Amplifier](https://www.sparkfun.com/products/11044) | 1 | 
+|[Adafruit BLE Module](https://www.adafruit.com/product/2479)| 1 | 
 | **Micro SD Card** | 1 | 
-| Dual H Bridge Motor Driver | 1 | 
+|[Dual H Bridge Motor Driver](https://www.sparkfun.com/products/14450)| 1 | 
 | [Shadow Chasis Motor (Pair)](https://www.sparkfun.com/products/13302) | 1 | 
-| AAA Batteries | 4 |
+| AA Batteries | 4 |
 |[Anker PowerCore 20010 Portable Charger](https://www.amazon.com/gp/product/B00X5RV14Y/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&th=1) | 1 | 
 |[Anker USB 3.0 to USB A cable](https://www.amazon.com/gp/product/B01A6F3WHG/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)| 1 | 
 | USB - to USB -  cable | 1 | 
