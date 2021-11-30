@@ -32,7 +32,7 @@ Fall 2021
 | Mbed LPC1678 | 1 | 
 | 4180 Robot Kit | 1 | 
 | VL53L0X ToF Sensors | 2 |
-| RGB LEDS | 2 |
+| RGB LEDs | 2 |
 | Speaker | 1 | 
 | Class D Audio Amplifier | 1 | 
 | Adafruit BLE Module | 1 | 
