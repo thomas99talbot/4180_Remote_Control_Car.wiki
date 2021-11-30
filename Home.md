@@ -57,7 +57,7 @@ Fall 2021
 
 ### Hookup Guide for the Mbed LPC1768
 
-* Step 1: Assemble the Robot from the 4180 parts kit according to the tutorial at: https://www.youtube.com/watch?v=aJRYTqZu5OE
+* Step 1: Assemble the Robot from the 4180 parts kit according to the tutorial at: https://www.youtube.com/watch?v=aJRYTqZu5OE.
 
 * Step 2: Dual H-Bridge Motor Driver Hookup 
 ![Dual H-Bridge Motor Driver](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/DualHBridge.png)  
