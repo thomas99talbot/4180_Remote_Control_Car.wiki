@@ -17,11 +17,11 @@ Fall 2021
 | ----------------- | -------- |
 | Button 1 'B1' | Honk the horn |
 | Button 2 'B2' | Turn on the front RGB LEDs headlights (white) | 
-| Button 3 'B3'| Apply Brakes - slow down the motor speed and turn on the red brake lights | 
+| Button 3 'B3'| Apply brakes - slow down the motor speed and turn on the red brake lights | 
 | Up Arrow 'B5' | Increase speed of the motors |
 | Down Arrow 'B6' | Decrease the speed of the motors and engage the back up camera |
-| Left Arrow 'B7' | Turn the car to the left and flash the left RBG LED (red) | 
-| Right Arrow 'B8' | turn the car to the right and flash the right RGG LED (red) | 
+| Left Arrow 'B7' | Turn the car to the left and flash the left RGB LED (red) | 
+| Right Arrow 'B8' | Turn the car to the right and flash the right RGB LED (red) | 
 
 * The Raspberry Pi 4 connects to the Mbed over a USB serial port.
 * The Pi Camera will face backward on the car and connect to the Pi 4 via the CSI interface. When the user selects the down arrow on the Adafruit BLE control panel, the Pi Camera will display a 5-second video of the car’s rear surroundings on a remote desktop screen over VNC viewer.  
