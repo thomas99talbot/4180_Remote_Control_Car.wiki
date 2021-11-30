@@ -2,7 +2,7 @@
 by Kelly Lord and Thomas Talbot  
 ECE4180-B  
 Fall 2021  
-## Demonstration Video: 
+## Demonstration Video 
 ## Description
 
 * We built a Bluetooth-controlled vehicle with blind-spot detection, horn, LED light features, and a backup camera. The Adafruit BLE Module sends commands to the Mbed microcontroller to control a car built using the robot wheels and assembly in the 4180 parts kit. 
@@ -44,8 +44,8 @@ Fall 2021
 | USB A to USB C cable | 1 | 
 | USB - to USB -  cable | 1 | 
 | jumper wires for mbed connections | ~25 | 
-| Raspberry Pi 4 | 1 | 
-| Pi Camera Module 2 | 1 | 
+| [Raspberry Pi 4 Model B ](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)| 1 | 
+|[Raspberry Pi Camera Module 2](https://www.raspberrypi.com/products/camera-module-v2/) | 1 | 
 
 
 
