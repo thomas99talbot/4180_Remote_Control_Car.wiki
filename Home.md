@@ -98,10 +98,29 @@ Fall 2021
 Step 1: Attach the Raspberry Pi Camera Module 2 to the Pi 4. 
 ![Raspberry Pi 4 With Pi Camera](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/RP4WithPiCamera.png)
 
+Step 2: Power the Raspberry Pi 4 using the Anker PowerCore 20010 Portable Charger. <insert image> 
+
+Step 3: Place the portable charger and the Pi 4 onto the Shadow Chasis with the Pi Camera facing the rear. 
+
+<insert image> 
+
+Step 4: Connect the Pi 4 to the mbed LPC1678 using a USB 3.0 to mini USB cable. <insert image> 
+
 ## Software Setup 
 ### Software on the Mbed LPC1768 
 * Thread x 
 ### Software Setup on the Raspberry Pi 4 
+
+Step 1: Before hooking up the Pi to the Remote Control Car Chasis, download the [serial_read.py](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/serial_read.py) to the Pi's SD card. 
+
+Step 2: Once the Pi is hooked into the Car Chasis, log into the Pi over a VNC viewer remote desktop (usnig a laptop on the same IP subnet).<Insert Screenshot when code is done>. 
+
+Step 3: On the remote desktop, open up the "serial_read.py" in the Thonny Python IDE and hit "Run". <insert screenshot of IDE steps> . 
+
+The "serial_read.py" program 
+  
+
+
 
 
 
