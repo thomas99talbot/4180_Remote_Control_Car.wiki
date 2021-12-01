@@ -39,7 +39,7 @@ Fall 2021
 |[Adafruit BLE Module](https://www.adafruit.com/product/2479)| 1 | 
 | **Micro SD Card** | 1 | 
 |[Dual H Bridge Motor Driver](https://www.sparkfun.com/products/14450)| 1 | 
-| [Shadow Chasis Motor (Pair)](https://www.sparkfun.com/products/13302) | 1 | 
+|[Shadow Chasis Motor (Pair)](https://www.sparkfun.com/products/13302) | 1 | 
 | AA Batteries | 4 |
 |[Anker PowerCore 20010 Portable Charger](https://www.amazon.com/gp/product/B00X5RV14Y/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&th=1) | 1 | 
 |[Anker USB 3.0 to USB A cable](https://www.amazon.com/gp/product/B01A6F3WHG/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)| 1 | 
@@ -95,7 +95,7 @@ Fall 2021
 | p28 (Serial TX) | RXI |
 
 ### Hookup Guide for the Raspberry Pi 4 
-
+Step 1: Attach the Raspberry Pi Camera Module 2 to the Pi 4. 
 ![Raspberry Pi 4 With Pi Camera](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/RP4WithPiCamera.png)
 
 ## Software Setup 
