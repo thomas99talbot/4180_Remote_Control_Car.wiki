@@ -96,6 +96,7 @@ Fall 2021
 
 ### Hookup Guide for the Raspberry Pi 4 
 
+![Raspberry Pi 4 With Pi Camera](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/RP4WithPiCamera.png)
 
 ## Software Setup 
 ### Software on the Mbed LPC1768 
