@@ -143,17 +143,20 @@ Step 2: On the Pi 4, enable VNC and Camera interfaces on the Pi. To do this grap
 
 Step 3: Install [https://www.realvnc.com/en/connect/download/viewer/](VNCviewer) on a laptop and connect to WiFi using GTother if you are on the GT campus. 
 
-Step 4: Determine the Pi's IP address. On the Pi's terminal application type "ifconfig". The IP address is shown for the "wlan0" interface.  
+Step 4: Determine the Pi's IP address. If you are on the GT campus, connect to WiFi using GTother. If you are off campus, ensure that the Pi is on the same IP subnet as the laptop. In the Pi's terminal application type "ifconfig". The IP address is shown for the "wlan0" interface.  
 ![Pi IP address](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/FindingIPAddress.png) 
 In this example, the Pi's IPv4 address is 172.16.112.224. 
 
-Step 5: On VNCviewer, connect to the Pi's IP address found in _Step 4_. The default  username is **pi** and the password is **raspberry**. Once it connects, the Pi’s GUI window will appear on the PC. 
+Step 5: On laptop's VNCviewer application, connect to the Pi's IP address found in _Step 4_. The default username is **pi** and the password is **raspberry**. 
+![Connecting to VNC on laptop.](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/LoggingIntoPiOverVNC.png)
 
-Step 2: log into the Pi over a VNC viewer remote desktop (using a laptop on the same IP subnet) Insert Screenshot when code is done. 
+Once it connects, the Pi’s GUI window will appear on the PC. 
 
-Step 3: On the remote desktop, open up "serial_read.py" in the Thonny Python IDE and hit "Run". insert screenshot of IDE steps. 
+Step 6: In the remote desktop, open up "serial_read.py" in the Thonny Python IDE and hit "Run". insert screenshot of IDE steps. 
 
 The "serial_read.py" program reads characters over the USB port by opening up "dev/ttyACM0". If the character "b'1'" is received  from the Mbed then a 5 second recording from the Pi camera is displayed. 
+
+Step 7: Disconnect the Raspberry Pi 4's HDMI0 port from the monitor and leave the laptop connected to the Pi over VNC. **Return to Step 4 in the Hookup Guide for Raspberry Pi 4. **
   
 
 
