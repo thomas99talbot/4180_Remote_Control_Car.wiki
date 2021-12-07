@@ -111,14 +111,14 @@ Fall 2021
 * Push the plastic clip back into place. 
 
 As shown in the image below. 
-![Raspberry Pi 4 With Pi Camera](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/RP4WithPiCamera.png)
+![Raspberry Pi 4 With Pi Camera](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/CameraCable.jpg)
 
-**Step 2:** Power the Raspberry Pi 4 using a USB 3.0 to USB C cable from the Anker PowerCore 20010 Portable Charger to the Pi's USB C power input. <insert image> 
+**Step 2:** Power the Raspberry Pi 4 using a USB 3.0 to USB C cable from the Anker PowerCore 20010 Portable Charger to the Pi's USB C power input. 
+![Powering On the Pi](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/PowerOnPi.jpg)
+The Raspberry Pi 4's red PWR light should turn on. 
 
-
-**Step 3:** Connect the Pi's HDMI0 port to an HDMI input on a monitor. 
-
-<insert image>
+**Step 3:** Connect the Pi's HDMI0 port to an HDMI input on a monitor, wireless mouse, and wireless keyboard.   
+Insert screenshot. 
 **Jump to the Software Setup on the Raspberry Pi 4**
 
 **Step 4:** 
