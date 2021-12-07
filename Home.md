@@ -159,7 +159,7 @@ Once it connects, the Pi’s GUI window will appear on the PC.
 
 The "serial_read.py" program reads characters over the USB port by opening up "dev/ttyACM0". If the character "b'1'" is received  from the Mbed then a 5 second recording from the Pi camera is displayed. 
 
-**Step 7:** Disconnect the Raspberry Pi 4's HDMI0 port from the monitor and leave the laptop connected to the Pi over VNC. **Return to Step 4 in the Hookup Guide for Raspberry Pi 4.**
+**Step 7:** Disconnect the Raspberry Pi 4's HDMI0 port from the monitor and leave the laptop connected to the Pi over VNC. **Return to Step 4 in "Hookup Guide for the Raspberry Pi 4".**
   
 
 
