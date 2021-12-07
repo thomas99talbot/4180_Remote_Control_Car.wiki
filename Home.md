@@ -141,10 +141,11 @@ Step 2: On the Pi 4, enable VNC and Camera interfaces on the Pi. To do this grap
 * Ensure VNC and Camera is Enabled. 
 ![Pi 4 Interfaces](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/PiInterfaceSettings.png)
 
-Step 3: Install VNCviewer on a laptop and connect to WiFi using GTother if you are on the GT campus. 
+Step 3: Install [https://www.realvnc.com/en/connect/download/viewer/](VNCviewer) on a laptop and connect to WiFi using GTother if you are on the GT campus. 
 
-Step 4: Determine the Pi's IP address. If the cursor is held over the GUI WiFi icon, the IP address will display. 
-<insert Screenshot> . In this example, the Pi's IP address is . 
+Step 4: Determine the Pi's IP address. On the Pi's terminal application type "ifconfig". The IP address is shown for the "wlan0" interface.  
+![Pi IP address](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/FindingIPAddress.png) 
+In this example, the Pi's IPv4 address is 172.16.112.224. 
 
 Step 5: On VNCviewer, connect to the Pi's IP address found in _Step 4_. The default  username is **pi** and the password is **raspberry**. Once it connects, the Pi’s GUI window will appear on the PC. 
 
