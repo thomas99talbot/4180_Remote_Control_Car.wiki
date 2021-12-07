@@ -115,9 +115,24 @@ Step 4: Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. 
 * Thread x 
 ### Software Setup on the Raspberry Pi 4 
 
-Step 1: Before hooking up the Pi to the Remote Control Car Chasis, download the [serial_read.py](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/serial_read.py) to the Pi's SD card. 
+Step 1: Before hooking up the Pi to the Remote Control Car Chasis, download the [serial_read.py](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/serial_read.py) to the Pi's SD card. You can use a USB stick to transfer the file over if the Pi's web browser is too slow. 
 
-Step 2: Once the Pi is hooked into the Car Chasis, log into the Pi over a VNC viewer remote desktop (using a laptop on the same IP subnet) Insert Screenshot when code is done. 
+Step 2: On the Pi 4, enable VNC on the Pi. To do this graphically:
+
+On your Raspberry Pi, boot into the graphical desktop.
+
+Select Menu › Preferences › Raspberry Pi Configuration › Interfaces.
+
+Ensure VNC is Enabled. <insert Screenshot>. 
+
+Step 3: Install VNCviewer on a laptop and connect to WiFi using GTother if you are on the GT campus. 
+
+Step 4: Determine the Pi's IP address. If the cursor is held over the GUI WiFi icon, the IP address will display. 
+<insert Screenshot> . In this example, the Pi's IP address is . 
+
+Step 5: On VNCviewer, connect to the Pi's IP address found in _Step 4_. The default  username is **pi** and the password is **raspberry**. Once it connects, the Pi’s GUI window will appear on the PC. 
+
+Step 2: log into the Pi over a VNC viewer remote desktop (using a laptop on the same IP subnet) Insert Screenshot when code is done. 
 
 Step 3: On the remote desktop, open up "serial_read.py" in the Thonny Python IDE and hit "Run". insert screenshot of IDE steps. 
 
