@@ -121,13 +121,11 @@ The Raspberry Pi 4's red PWR light should turn on.
 Insert screenshot. 
 **Jump to the Software Setup on the Raspberry Pi 4**
 
-**Step 4:** 
-
-**Step 5:** Place the portable charger and the Pi 4 onto the Shadow Chasis with the Pi Camera facing the rear. 
+**Step 4:** Place the portable charger and the Pi 4 onto the Shadow Chasis with the Pi Camera facing the rear. 
 
 <insert image> 
 
-**Step 6:** Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. insert image
+**Step 5:** Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. insert image
 
 ## Software Setup 
 ### Software on the Mbed LPC1678 
