@@ -119,11 +119,11 @@ Step 1: Before hooking up the Pi to the Remote Control Car Chasis, download the 
 
 Step 2: On the Pi 4, enable VNC on the Pi. To do this graphically:
 
-On your Raspberry Pi, boot into the graphical desktop.
+* On your Raspberry Pi, boot into the graphical desktop.
 
-Select Menu › Preferences › Raspberry Pi Configuration › Interfaces.
+* Select Menu › Preferences › Raspberry Pi Configuration › Interfaces.
 
-Ensure VNC is Enabled. <insert Screenshot>. 
+* Ensure VNC is Enabled. <insert Screenshot>. 
 
 Step 3: Install VNCviewer on a laptop and connect to WiFi using GTother if you are on the GT campus. 
 
