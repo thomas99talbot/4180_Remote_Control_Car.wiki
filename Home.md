@@ -1,5 +1,5 @@
 # Bluetooth Remote Controlled Car 
-by Kelly Lord and Thomas Talbot  
+By Kelly Lord and Thomas Talbot  
 ECE4180-B  
 Fall 2021  
 ## Demonstration Video 
@@ -130,9 +130,9 @@ Step 6: Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. 
 * Thread x 
 ### Software Setup on the Raspberry Pi 4 
 
-Step 1: Before hooking up the Pi to the Remote Control Car Chasis, download the [serial_read.py](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/serial_read.py) to the Pi's SD card. You can use a USB stick to transfer the file over if the Pi's web browser is too slow. 
+**Step 1:** Before hooking up the Pi to the Remote Control Car Chasis, download the [serial_read.py](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/serial_read.py) to the Pi's SD card. You can use a USB stick to transfer the file over if the Pi's web browser is too slow. 
 
-Step 2: On the Pi 4, enable VNC and Camera interfaces on the Pi. To do this graphically:
+**Step 2:** On the Pi 4, enable VNC and Camera interfaces on the Pi. To do this graphically:
 
 * On your Raspberry Pi, boot into the graphical desktop.
 
