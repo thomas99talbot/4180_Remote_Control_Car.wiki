@@ -57,9 +57,9 @@ Fall 2021
 
 ### Hookup Guide for the Mbed LPC1768
 
-* Step 1: Assemble the Robot from the 4180 parts kit according to the tutorial at: https://www.youtube.com/watch?v=aJRYTqZu5OE.
+* **Step 1:** Assemble the Robot from the 4180 parts kit according to the tutorial at: https://www.youtube.com/watch?v=aJRYTqZu5OE.
 
-* Step 2: Dual H-Bridge Motor Driver Hookup 
+* **Step 2:** Dual H-Bridge Motor Driver Hookup 
 ![Dual H-Bridge Motor Driver](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/DualHBridge.png)  
 
 |  Mbed LPC1768 Pin | Dual H-bridge Pin | 5V External Power Supply | 
@@ -82,7 +82,7 @@ Fall 2021
 | left motor black | B02 | 
 | left motor red | B01 | 
 
-* Step 3: Adafruit BLE Module   
+* **Step 3:** Adafruit BLE Module   
 ![Adafruit Bluetooth Module](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/Bluefruit.png)  
  
 | Mbed LPC1768	| Adafruit BLE | 5V External Power Supply | 
@@ -94,12 +94,16 @@ Fall 2021
 | p27 (Serial RX) | TXO |
 | p28 (Serial TX) | RXI |
 
-* Step 4: Class D Audio Amp and Speaker
+* **Step 4:** Class D Audio Amp and Speaker
+
+* **Step 5:** RGB LEDs
+
+* **Step 6:** LiDAR Sensors
 
 
 
 ### Hookup Guide for the Raspberry Pi 4 
-Step 1: With the **power turned off**, attach the Raspberry Pi Camera Module 2 to the Pi 4. 
+**Step 1:** With the **power turned off**, attach the Raspberry Pi Camera Module 2 to the Pi 4. 
 
 * Locate the Pi's Camera Module port.
 * Carefully pull up on the edges of the port’s plastic clip. 
@@ -109,21 +113,21 @@ Step 1: With the **power turned off**, attach the Raspberry Pi Camera Module 2 t
 As shown in the image below. 
 ![Raspberry Pi 4 With Pi Camera](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/RP4WithPiCamera.png)
 
-Step 2: Power the Raspberry Pi 4 using a USB 3.0 to USB C cable from the Anker PowerCore 20010 Portable Charger to the Pi's USB C power input. <insert image> 
+**Step 2:** Power the Raspberry Pi 4 using a USB 3.0 to USB C cable from the Anker PowerCore 20010 Portable Charger to the Pi's USB C power input. <insert image> 
 
 
-Step 3: Connect the Pi's HDMI0 port to an HDMI input on a monitor. 
+**Step 3:** Connect the Pi's HDMI0 port to an HDMI input on a monitor. 
 
 <insert image>
 **Jump to the Software Setup on the Raspberry Pi 4**
 
-Step 4: 
+**Step 4:** 
 
-Step 5: Place the portable charger and the Pi 4 onto the Shadow Chasis with the Pi Camera facing the rear. 
+**Step 5:** Place the portable charger and the Pi 4 onto the Shadow Chasis with the Pi Camera facing the rear. 
 
 <insert image> 
 
-Step 6: Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. insert image
+**Step 6:** Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. insert image
 
 ## Software Setup 
 ### Software on the Mbed LPC1678 
@@ -141,22 +145,22 @@ Step 6: Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. 
 * Ensure VNC and Camera is Enabled. 
 ![Pi 4 Interfaces](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/PiInterfaceSettings.png)
 
-Step 3: Install [https://www.realvnc.com/en/connect/download/viewer/](VNCviewer) on a laptop and connect to WiFi using GTother if you are on the GT campus. 
+**Step 3:** Install [https://www.realvnc.com/en/connect/download/viewer/](VNCviewer) on a laptop and connect to WiFi using GTother if you are on the GT campus. 
 
-Step 4: Determine the Pi's IP address. If you are on the GT campus, connect to WiFi using GTother. If you are off campus, ensure that the Pi is on the same IP subnet as the laptop. In the Pi's terminal application type "ifconfig". The IP address is shown for the "wlan0" interface.  
+**Step 4:** Determine the Pi's IP address. If you are on the GT campus, connect to WiFi using GTother. If you are off campus, ensure that the Pi is on the same IP subnet as the laptop. In the Pi's terminal application type "ifconfig". The IP address is shown for the "wlan0" interface.  
 ![Pi IP address](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/FindingIPAddress.png) 
 In this example, the Pi's IPv4 address is 172.16.112.224. 
 
-Step 5: On laptop's VNCviewer application, connect to the Pi's IP address found in _Step 4_. The default username is **pi** and the password is **raspberry**. 
+**Step 5:** On laptop's VNCviewer application, connect to the Pi's IP address found in _Step 4_. The default username is **pi** and the password is **raspberry**. 
 ![Connecting to VNC on laptop.](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/LoggingIntoPiOverVNC.png)
 
 Once it connects, the Pi’s GUI window will appear on the PC. 
 
-Step 6: In the remote desktop, open up "serial_read.py" in the Thonny Python IDE and hit "Run". insert screenshot of IDE steps. 
+**Step 6:** In the remote desktop, open up "serial_read.py" in the Thonny Python IDE and hit "Run". insert screenshot of IDE steps. 
 
 The "serial_read.py" program reads characters over the USB port by opening up "dev/ttyACM0". If the character "b'1'" is received  from the Mbed then a 5 second recording from the Pi camera is displayed. 
 
-Step 7: Disconnect the Raspberry Pi 4's HDMI0 port from the monitor and leave the laptop connected to the Pi over VNC. **Return to Step 4 in the Hookup Guide for Raspberry Pi 4. **
+**Step 7:** Disconnect the Raspberry Pi 4's HDMI0 port from the monitor and leave the laptop connected to the Pi over VNC. **Return to Step 4 in the Hookup Guide for Raspberry Pi 4. **
   
 
 
