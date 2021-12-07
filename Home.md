@@ -94,6 +94,10 @@ Fall 2021
 | p27 (Serial RX) | TXO |
 | p28 (Serial TX) | RXI |
 
+* Step 4: Class D Audio Amp and Speaker
+
+
+
 ### Hookup Guide for the Raspberry Pi 4 
 Step 1: Attach the Raspberry Pi Camera Module 2 to the Pi 4 as seen in the image below. 
 ![Raspberry Pi 4 With Pi Camera](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/RP4WithPiCamera.png)
