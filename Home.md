@@ -43,7 +43,7 @@ Fall 2021
 | AA Batteries | 4 |
 |[Anker PowerCore 20010 Portable Charger](https://www.amazon.com/gp/product/B00X5RV14Y/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&th=1) | 1 | 
 |[Anker USB 3.0 to USB A cable](https://www.amazon.com/gp/product/B01A6F3WHG/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)| 1 | 
-| USB - to USB -  cable | 1 | 
+| USB 3.0 to mini USB cable | 1 | 
 | jumper wires for mbed connections | ~25 | 
 | [Raspberry Pi 4 Model B ](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)| 1 | 
 |[Raspberry Pi Camera Module 2](https://www.raspberrypi.com/products/camera-module-v2/) | 1 | 
@@ -53,7 +53,7 @@ Fall 2021
 
 ## Hardware Setup 
 
-### Mbed LPC1768 Schematic
+### Schematic
 
 ### Hookup Guide for the Mbed LPC1768
 
@@ -99,16 +99,31 @@ Fall 2021
 
 
 ### Hookup Guide for the Raspberry Pi 4 
-Step 1: Attach the Raspberry Pi Camera Module 2 to the Pi 4 as seen in the image below. 
+Step 1: With the **power turned off**, attach the Raspberry Pi Camera Module 2 to the Pi 4. 
+
+* Locate the Pi's Camera Module port.
+* Carefully pull up on the edges of the port’s plastic clip. 
+* Insert the Camera Module ribbon cable; be sure that the connectors at the bottom of the ribbon cable are facing the contacts in the port.
+* Push the plastic clip back into place. 
+
+As shown in the image below. 
 ![Raspberry Pi 4 With Pi Camera](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/RP4WithPiCamera.png)
 
-Step 2: Power the Raspberry Pi 4 using the Anker PowerCore 20010 Portable Charger. <insert image> 
+Step 2: Power the Raspberry Pi 4 using a USB 3.0 to USB C cable from the Anker PowerCore 20010 Portable Charger to the Pi's USB C power input. <insert image> 
 
-Step 3: Place the portable charger and the Pi 4 onto the Shadow Chasis with the Pi Camera facing the rear. 
+
+Step 3: Connect the Pi's HDMI0 port to an HDMI input on a monitor. 
+
+<insert image>
+**Jump to the Software Setup on the Raspberry Pi 4**
+
+Step 4: 
+
+Step 5: Place the portable charger and the Pi 4 onto the Shadow Chasis with the Pi Camera facing the rear. 
 
 <insert image> 
 
-Step 4: Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. insert image
+Step 6: Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. insert image
 
 ## Software Setup 
 ### Software on the Mbed LPC1678 
@@ -117,13 +132,14 @@ Step 4: Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. 
 
 Step 1: Before hooking up the Pi to the Remote Control Car Chasis, download the [serial_read.py](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/serial_read.py) to the Pi's SD card. You can use a USB stick to transfer the file over if the Pi's web browser is too slow. 
 
-Step 2: On the Pi 4, enable VNC on the Pi. To do this graphically:
+Step 2: On the Pi 4, enable VNC and Camera interfaces on the Pi. To do this graphically:
 
 * On your Raspberry Pi, boot into the graphical desktop.
 
-* Select Menu › Preferences › Raspberry Pi Configuration › Interfaces.
+* **Select Menu › Preferences › Raspberry Pi Configuration › Interfaces**.
 
-* Ensure VNC is Enabled. <insert Screenshot>. 
+* Ensure VNC and Camera is Enabled. 
+![Pi 4 Interfaces](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/PiInterfaceSettings.png)
 
 Step 3: Install VNCviewer on a laptop and connect to WiFi using GTother if you are on the GT campus. 
 
