@@ -57,9 +57,9 @@ Fall 2021
 
 ### Hookup Guide for the Mbed LPC1768
 
-* **Step 1:** Assemble the Robot from the 4180 parts kit according to the tutorial at: https://www.youtube.com/watch?v=aJRYTqZu5OE.
+**Step 1:** Assemble the Robot from the ECE4180 parts kit according to the tutorial at: https://www.youtube.com/watch?v=aJRYTqZu5OE.
 
-* **Step 2:** Dual H-Bridge Motor Driver Hookup 
+**Step 2:** Dual H-Bridge Motor Driver Hookup 
 ![Dual H-Bridge Motor Driver](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/DualHBridge.png)  
 
 |  Mbed LPC1768 Pin | Dual H-bridge Pin | 5V External Power Supply | 
@@ -94,16 +94,16 @@ Fall 2021
 | p27 (Serial RX) | TXO |
 | p28 (Serial TX) | RXI |
 
-* **Step 4:** Class D Audio Amp and Speaker
+**Step 4:** Class D Audio Amp and Speaker
 
-* **Step 5:** RGB LEDs
+**Step 5:** RGB LEDs
 
-* **Step 6:** LiDAR Sensors
+**Step 6:** LiDAR Sensors
 
 
 
 ### Hookup Guide for the Raspberry Pi 4 
-* **Step 1:** Create a Linux 16 GB uSD Boot Disk and Boot Raspberry Pi OS (Buster) on the Pi 4. At the time of this writing, the latest Raspberry Pi OS (Bullseye) does not support the picamera module. A legacy OS (Buster) will need to be installed. 
+**Step 1:** Create a Linux 16 GB uSD Boot Disk and Boot Raspberry Pi OS (Buster) on the Pi 4. At the time of this writing, the latest Raspberry Pi OS (Bullseye) does not support the picamera module. A legacy OS (Buster) will need to be installed. 
 The easiest way to do this is by first installing [Raspberry Pi Imager](https://www.raspberrypi.com/software/). Then: 
 * Connect an uSD card reader with the uSD card inside.
 
@@ -117,8 +117,9 @@ The easiest way to do this is by first installing [Raspberry Pi Imager](https://
 * Click on the Write button to begin writing data to the uSD Card.
 
 If you like to use a tool other than Raspberry Pi Imager to write to your uSD card, additional documentation can be found [here](https://www.raspberrypi.com/documentation/computers/getting-started.html). 
+Once you have written the Rapsberry Pi OS (Legacy) to your uSD card, insert the uSD card into the Pi's uSD card reader. 
 
-**Step 1:** With the **power turned off**, attach the Raspberry Pi Camera Module 2 to the Pi 4. 
+**Step 2:** With the **power turned off**, attach the Raspberry Pi Camera Module 2 to the Pi 4. 
 
 * Locate the Pi's Camera Module port.
 * Carefully pull up on the edges of the port’s plastic clip. 
@@ -128,19 +129,19 @@ If you like to use a tool other than Raspberry Pi Imager to write to your uSD ca
 As shown in the image below. 
 ![Raspberry Pi 4 With Pi Camera](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/CameraCable.jpg)
 
-**Step 2:** Power the Raspberry Pi 4 using a USB 3.0 to USB C cable from the Anker PowerCore 20010 Portable Charger to the Pi's USB C power input. 
+**Step 3:** Power the Raspberry Pi 4 using a USB 3.0 to USB C cable from the Anker PowerCore 20010 Portable Charger to the Pi's USB C power input. 
 ![Powering On the Pi](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/PowerOnPi.jpg)
 The Raspberry Pi 4's red PWR light should turn on. 
 
-**Step 3:** Connect the Pi's HDMI0 port to an HDMI input on a monitor, wireless mouse, and wireless keyboard.   
+**Step 4:** Connect the Pi's HDMI0 port to an HDMI input on a monitor, wireless mouse, and wireless keyboard.   
 Insert screenshot. 
 **Jump to the Software Setup on the Raspberry Pi 4**
 
-**Step 4:** Place the portable charger and the Pi 4 onto the Shadow Chasis with the Pi Camera facing the rear. 
+**Step 5:** Place the portable charger and the Pi 4 onto the Shadow Chasis with the Pi Camera facing the rear. 
 
 <insert image> 
 
-**Step 5:** Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. insert image
+**Step 6:** Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. insert image
 
 ## Software Setup 
 ### Software on the Mbed LPC1678 
