@@ -107,7 +107,9 @@ Fall 2021
 The easiest way to do this is by first installing [Raspberry Pi Imager](https://www.raspberrypi.com/software/). Then: 
 * Connect an uSD card reader with the uSD card inside.
 
-* Open Raspberry Pi Imager and select **Choose Operating System** > .
+* Open Raspberry Pi Imager and select **Choose Operating System** > . As shown in the image below. 
+
+![](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/RaspPiOSVersion.png)
 
 
 * Choose the SD card you wish to write to.
