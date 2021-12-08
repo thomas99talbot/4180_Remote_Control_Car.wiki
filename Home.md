@@ -103,6 +103,18 @@ Fall 2021
 
 
 ### Hookup Guide for the Raspberry Pi 4 
+* **Step 1:** Create a Linux 16 GB uSD Boot Disk and Boot Raspberry Pi OS (Buster) on the Pi 4. At the time of this writing, the latest Raspberry Pi OS (Bullseye) does not support the picamera module. A legacy OS (Buster) will need to be installed. 
+The easiest way to do this is by first installing [Raspberry Pi Imager](https://www.raspberrypi.com/software/). Then: 
+* Connect an uSD card reader with the uSD card inside.
+
+* Open Raspberry Pi Imager and select **Choose Operating System** > .
+
+
+* Choose the SD card you wish to write to.
+
+* Click on the Write button to begin writing data to the uSD Card.
+
+
 **Step 1:** With the **power turned off**, attach the Raspberry Pi Camera Module 2 to the Pi 4. 
 
 * Locate the Pi's Camera Module port.
