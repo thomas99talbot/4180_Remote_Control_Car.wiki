@@ -122,7 +122,7 @@ Once you have written the Rapsberry Pi OS (Legacy) to your uSD card, insert the 
 * Insert the Camera Module ribbon cable; be sure that the connectors at the bottom of the ribbon cable are facing the contacts in the port.
 * Push the plastic clip back into place. 
 
-As shown in the image below. 
+Make sure the Pi's ribbon cable blue tab is facing the USB and Ethernet ports. As shown in the image below. 
 ![Raspberry Pi 4 With Pi Camera](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/CameraCable.jpg)
 
 **Step 3:** Power the Raspberry Pi 4 using a USB 3.0 to USB C cable from the Anker PowerCore 20010 Portable Charger to the Pi's USB C power input. 
