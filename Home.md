@@ -8,7 +8,7 @@ Fall 2021
 * We built a Bluetooth-controlled vehicle with blind-spot detection, horn, LED light features, and a backup camera. The Adafruit BLE Module sends commands to the Mbed microcontroller to control a car built using the robot wheels and assembly in the 4180 parts kit. 
 
 * The dual H-bridge drives the car wheels (with DC motors). 
-* The class D amplifier, speaker, and microSD card **(or the flash on Mbed)** are used to play horn tones. 
+* The class D amplifier, speaker, and flash on Mbed are used to play horn tones. 
 * Two RGB LEDs on the left and right sides of the car serve as turn signals, headlights, and blind-spot indicators. 
 * Two LiDAR sensors placed on the left and right sides of the car. An RGB LED that will light up orange when objects are detected within a certain threshold creates a blind-spot detection mechanism. 
 * The "Adafruit Bluefruit BLE" mobile app controls the robot according to the following control table. 
@@ -24,7 +24,7 @@ Fall 2021
 | Right Arrow 'B8' | Turn the car to the right and flash the right RGB LED (red) | 
 
 * The Raspberry Pi 4 connects to the Mbed over a USB serial port.
-* The Pi Camera will face backward on the car and connect to the Pi 4 via the CSI interface. When the user selects the down arrow on the Adafruit BLE control panel, the Pi Camera will display a 5-second video of the car’s rear surroundings on a remote desktop screen over VNC viewer.  
+* The Pi Camera will face backward on the car and connect to the Pi 4 via the CSI interface. When the user selects the down arrow on the Adafruit BLE control panel, the Pi Camera will display a 5-second video of the car’s rear surroundings on a remote desktop screen over VNCviewer.  
 ## Parts List 
 
 | Part | Quantity | 
@@ -37,7 +37,6 @@ Fall 2021
 |[Speaker](https://www.sparkfun.com/products/11089)| 1 | 
 |[Class D Audio Amplifier](https://www.sparkfun.com/products/11044) | 1 | 
 |[Adafruit BLE Module](https://www.adafruit.com/product/2479)| 1 | 
-| **Micro SD Card** | 1 | 
 |[Dual H Bridge Motor Driver](https://www.sparkfun.com/products/14450)| 1 | 
 |[Shadow Chasis Motor (Pair)](https://www.sparkfun.com/products/13302) | 1 | 
 | AA Batteries | 4 |
@@ -77,12 +76,12 @@ Fall 2021
 
 | Motor lead attachments | Dual H-bridge Pin |
 | ------------------------ | ----------------- | 
-| right motor red (check these in final design depends on orientation of breadboard) | A02 | 
+| right motor red (**check these in final design depends on orientation of breadboard)**| A02 | 
 | right motor black| A01 | 
 | left motor black | B02 | 
 | left motor red | B01 | 
 
-* **Step 3:** Adafruit BLE Module   
+**Step 3:** Adafruit BLE Module   
 ![Adafruit Bluetooth Module](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/Bluefruit.png)  
  
 | Mbed LPC1768	| Adafruit BLE | 5V External Power Supply | 
@@ -99,8 +98,6 @@ Fall 2021
 **Step 5:** RGB LEDs
 
 **Step 6:** LiDAR Sensors
-
-
 
 ### Hookup Guide for the Raspberry Pi 4 
 **Step 1:** Create a Linux 16 GB uSD Boot Disk and Boot Raspberry Pi OS (Buster) on the Pi 4. At the time of this writing, the latest Raspberry Pi OS (Bullseye) does not support the picamera module. A legacy OS (Buster) will need to be installed. 
