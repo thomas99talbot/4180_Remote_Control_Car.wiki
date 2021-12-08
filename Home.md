@@ -104,7 +104,7 @@ Fall 2021
 The easiest way to do this is by first installing [Raspberry Pi Imager](https://www.raspberrypi.com/software/). Then: 
 * Connect an uSD card reader with the uSD card inside.
 
-* Open Raspberry Pi Imager and select **Choose Operating System** > . As shown in the image below. 
+* Open Raspberry Pi Imager and install the desktop legacy OS by selecting: **Choose Operating System** > **Raspberry Pi OS (other) > **Raspberry Pi OS (Legacy)**. As shown in the image below. 
 
 ![](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/RaspPiOSVersion.png)
 
