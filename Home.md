@@ -100,7 +100,7 @@ Fall 2021
 **Step 6:** LiDAR Sensors
 
 ### Hookup Guide for the Raspberry Pi 4 
-**Step 1:** Create a Linux 16 GB uSD Boot Disk and Boot Raspberry Pi OS (Buster) on the Pi 4. At the time of this writing, the latest Raspberry Pi OS (Bullseye) does not support the picamera module. A legacy OS (Buster) will need to be installed. 
+**Step 1:** Create a Linux 16 GB uSD Boot Disk and boot Raspberry Pi OS (Buster) on the Pi 4. At the time of this writing, the latest Raspberry Pi OS (Bullseye) does not support the picamera module. A legacy OS (Buster) will need to be installed. 
 The easiest way to do this is by first installing [Raspberry Pi Imager](https://www.raspberrypi.com/software/). Then: 
 * Connect an uSD card reader with the uSD card inside.
 
