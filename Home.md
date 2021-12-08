@@ -130,7 +130,7 @@ As shown in the image below.
 ![Powering On the Pi](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/PowerOnPi.jpg)
 The Raspberry Pi 4's red PWR light should turn on. 
 
-**Step 4:** Connect the Pi's HDMI0 port to an HDMI input on a monitor, wireless mouse, and wireless keyboard.   
+**Step 4:** Connect the Pi's HDMI0 port to an HDMI input on a monitor. Also connect a wireless mouse and a wireless keyboard.   
 Insert screenshot. 
 **Jump to the Software Setup on the Raspberry Pi 4**
 
@@ -138,7 +138,7 @@ Insert screenshot.
 
 <insert image> 
 
-**Step 6:** Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. insert image
+**Step 6:** Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. The Mbed LPC1678 will recieve power as well as data over the USB cable. insert image
 
 ## Software Setup 
 ### Software on the Mbed LPC1678 
