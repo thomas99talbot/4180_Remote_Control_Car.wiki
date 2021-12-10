@@ -136,6 +136,7 @@ Note: Attach a 370 Ohm resistor to each color input of the LEDs.
 
 Note: LiDAR sensors may need to be held in place with tape. 
 ### Hookup Guide for the Raspberry Pi 4 
+Note: The Hookup Guide for the Pi 4 should be completed before the "Software Setup of the Raspberry Pi 4". 
 **Step 1:** Create a Linux 16 GB uSD Boot Disk and boot Raspberry Pi OS (Buster) on the Pi 4. At the time of this writing, the latest Raspberry Pi OS (Bullseye) does not support the picamera. A legacy OS (Buster) will need to be installed. 
 The easiest way to do this is by first installing [Raspberry Pi Imager](https://www.raspberrypi.com/software/). Then: 
 * Connect an uSD card reader with the uSD card inside.
@@ -167,8 +168,6 @@ The Raspberry Pi 4's red PWR light should turn on.
 
 **Step 4:** Connect the Pi's HDMI0 port to an HDMI input on a monitor. Also, connect a wireless mouse and a wireless keyboard as seen in the image below. 
 ![Pi With Keyboard and Mouse](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/Pi%204%20with%20keyboardPower.jpg)   
-
-**Jump to the Software Setup on the Raspberry Pi 4**
 
 **Step 5:** Place the Anker portable charger and the Pi 4 onto the Shadow Chasis with the Pi Camera facing the rear. 
 
