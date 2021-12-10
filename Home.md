@@ -196,9 +196,7 @@ The Raspberry Pi 4's red PWR light should turn on.
 **Step 2:** On line 28 of the [subprocess_backup_cam.py](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/subprocess_backup_cam.py), ensure that the file path to the [video_stream.sh](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/video_stream.sh) matches where you saved the video_stream.sh bash script on the Pi. See the image below. 
 ![](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/pathToBash.png)
 
-**Step 3:**
-
-**Step 2:** On the Pi 4, enable VNC (optional) and Camera interfaces on the Pi. To do this graphically:
+**Step 3:** On the Pi 4, enable VNC (optional) and Camera interfaces on the Pi. To do this graphically:
 
 * On your Raspberry Pi, boot into the graphical desktop.
 
@@ -207,15 +205,25 @@ The Raspberry Pi 4's red PWR light should turn on.
 * Ensure VNC and Camera is Enabled. 
 ![Pi 4 Interfaces](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/PiInterfaceSettings.png)
 
-**Step 3:** Install [VLC](https://www.videolan.org/) on a laptop and connect to WiFi using GTother if you are on the GT campus. 
+**Step 4:** Install [VLC](https://www.videolan.org/) on a laptop and connect to WiFi using GTother if you are on the GT campus. 
 
-**Step 4:** Determine the Pi's IP address. If you are on the GT campus, connect to WiFi using GTother. If you are off campus, ensure that the Pi is on the same IP subnet as the laptop. In the Pi's terminal application type "ifconfig". The IP address is shown for the "wlan0" interface. 
+**Step 5:** Determine the Pi's IP address. If you are on the GT campus, connect to WiFi using GTother. If you are off campus, ensure that the Pi is on the same IP subnet as the laptop. In the Pi's terminal application type "ifconfig". The IP address is shown for the "wlan0" interface. 
 ![Pi IP address](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/FindingIPAddress.png) 
 In this example, the Pi's IPv4 address is 172.16.112.224. We will need this IP address later when connecting the the Pi's video stream over VLC. 
 
-**Step 6:** While the Pi is connected to monitor, keyboard and mouse, open up "pushb" in the Thonny Python IDE and hit "Run". insert screenshot of IDE steps. 
+**Step 6:** While the Pi is connected to monitor, keyboard and mouse, open [subprocess_backup_camp.py](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/subprocess_backup_cam.py) in the Thonny Python IDE and hit "Run". insert screenshot of IDE steps. 
 
-The "serial_read.py" program reads characters over the USB port by opening up "dev/ttyACM0". If the character "b'1'" is received  from the Mbed then a 5 second recording from the Pi camera is displayed. 
+The script reads characters over the USB port by opening up "dev/ttyACM0". If the character "b'1'" is received from the Mbed then the [video_stream.sh](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/video_stream.sh) bash script is called.
+`#!/bin/sh
+echo starting raspivid
+sudo raspivid -o - -t 30000  -w 800 -h 600 --nopreview -fps 12 | cvlc -vvv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8080/}' :demux=h264`
+
+The "video_stream.sh" bash script is shown in the image above. It runs a single command that pipes video stream output from the raspivid command.
+-o is the output, set to none.
+-t is the length of the video clip, set to 30000 ms (30 s).
+-w and -h are the width and height of the video, 800 x 600 pixels.
+-fps is the frames per second for the video stream, a lower value like 12 should minimize dropouts. 
+| cvlc is a pipe that takes the output from the raspivid command and streams the video using an h264 encoding via real time streaming protocol (RTSP) over TCP.
 
 **Step 7:** Disconnect the Raspberry Pi 4's HDMI0 port from the monitor and leave the laptop connected to the Pi over VNC. **Return to Step 4 in "Hookup Guide for the Raspberry Pi 4".**
   
