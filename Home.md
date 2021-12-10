@@ -140,7 +140,16 @@ The Raspberry Pi 4's red PWR light should turn on.
 
 ## Software Setup 
 ### Software on the Mbed LPC1678 
-* Thread x 
+### Software on the Mbed LPC1678 
+* Thread 1 (Indicator): The RGB LEDs are managed using this thread.  Flags are set to determine the operating mode of the left and right LED.  For instance, when turning right, the right LED will flash to indicate a direction change.  The LEDs are also used to detect objects in the robot's blind spot.  
+* Thread 2 (Bluetooth): Commands from the Adafruit BLE are taken using this thread.  The control pad on the Bluefruit Connect app is used to send the following commands:
+..* Button 1: Blow horn
+..* Button 2: Toggle high beams
+..* Button 3: Brake
+..* Arrow Buttons: Move car
+* Thread 3 (Speed Control): Manages the speed of the motors as set by thread 2.
+* Thread 4 (Blindspot Monitoring): Interfaces with the two ToF sensors over I2C in order to read distance to closest object.  If an object is within a defined range, a blind spot bool is set to true.  The warning light is then handled by thread 1.
+* Thread 5 (Backup Camera): This thread interfaces with the Raspberry Pi, notifying the Pi when the car is moving in reverse.  A bit is set on the Mbed and read by the Pi, triggering the backup camera.
 ### Software Setup on the Raspberry Pi 4 
 
 **Step 1:** Before hooking up the Pi to the Remote Control Car Chasis, download the [subprocess_backup_cam.py](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/subprocess_backup_cam.py) script and the [video_stream.sh](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/video_stream.sh) bash script to the Pi's SD card. You can use a USB stick to transfer the file over if the Pi's web browser is too slow. 
