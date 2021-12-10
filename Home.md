@@ -74,9 +74,9 @@ Fall 2021
 | | VM | 5V DC |
 | Vout (3.3V) | VCC | |
 
-| Motor lead attachments | Dual H-bridge Pin |
+| (Front Facing) Motor lead attachments | Dual H-bridge Pin |
 | ------------------------ | ----------------- | 
-| right motor red (**check these in final design depends on orientation of breadboard)**| A02 | 
+| right motor red | A02 | 
 | right motor black| A01 | 
 | left motor black | B02 | 
 | left motor red | B01 | 
