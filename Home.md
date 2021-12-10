@@ -125,14 +125,16 @@ Note: Attach a 370 Ohm resistor to each color input of the LEDs.
 **Step 6:** LiDAR Sensors
 
 ![ToF Sensors](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed_Helmut/images/ToFSensor.jpg)
-| Mbed LPC1768 | VL53L0X (Left) | VL53L0X (Right) |
-|----------|--------------------|---------------------|
-| P9       | SCL                | SCL                 |
-| P10      | SDA                | SDA                 |
-| Vin      | Vin                | Vin                 |
-| GND      | GND                | GND                 |
-| P11      | XSHUT              |                     |
-| P12      |                    | XSHUT               |
+| Mbed LPC1768 | VL53L0X (Left) | VL53L0X (Right) | 5V External Power Supply 
+|----------|--------------------|---------------------|-----------|
+| P9       | SCL                | SCL                 | |
+| P10      | SDA                | SDA                 | |
+|          | Vin                | Vin                 | 5V |
+| GND      | GND                | GND                 | GND |
+| P11      | XSHUT              |                     | |
+| P12      |                    | XSHUT               | |
+
+Note: LiDAR sensors may need to be held in place with tape. 
 ### Hookup Guide for the Raspberry Pi 4 
 **Step 1:** Create a Linux 16 GB uSD Boot Disk and boot Raspberry Pi OS (Buster) on the Pi 4. At the time of this writing, the latest Raspberry Pi OS (Bullseye) does not support the picamera. A legacy OS (Buster) will need to be installed. 
 The easiest way to do this is by first installing [Raspberry Pi Imager](https://www.raspberrypi.com/software/). Then: 
