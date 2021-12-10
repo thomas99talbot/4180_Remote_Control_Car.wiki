@@ -230,6 +230,9 @@ The "video_stream.sh" bash script is shown in the code above. It runs a command 
 
 **Step 7:** Disconnect the Raspberry Pi 4's HDMI0 port from the monitor and leave the laptop connected to the Pi over VNC. **Return to Step 4 in "Hookup Guide for the Raspberry Pi 4".**
   
+**Step 8:** When the remote control car is in reverse you can view the video stream of the backup camera from a laptop on the same IP subnet. To connect to the backup camera, open up VLC and select **File>Open Network...**. 
+
+Type in the network URL using the Pi's IP address found in Step 4. In this example the network URL of the Pi is "rtsp://172.16.112.24:8080/". 
 
 
 
