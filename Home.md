@@ -215,9 +215,9 @@ In this example, the Pi's IPv4 address is 172.16.112.224. We will need this IP a
 **Step 6:** While the Pi is connected to a monitor, keyboard, and mouse, open [subprocess_backup_camp.py](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/subprocess_backup_cam.py) in the Thonny Python IDE and hit the green "Run" button. As seen in the image below. 
 ![](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/ThonnyIDE.png)
 
-Note: If the script fails to run, double check that the Mbed is plugged into the USB serial port with device name "/dev/ttyACM0"
+If the script fails to run, double check that the Mbed is plugged into the USB serial port with device name "/dev/ttyACM0".
 
-The script reads characters over the USB port by opening up "dev/ttyACM0". If the character "b'1'" is received from the Mbed then the [video_stream.sh](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/video_stream.sh) bash script is called.
+The script reads characters over the USB port by opening up "/dev/ttyACM0". If the character "b'1'" is received from the Mbed then the [video_stream.sh](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/video_stream.sh) bash script is called.
 
 `sudo raspivid -o - -t 30000  -w 800 -h 600 --nopreview -fps 12 | cvlc -vvv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8080/}' :demux=h264`
 
