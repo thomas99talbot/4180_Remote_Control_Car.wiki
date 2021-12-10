@@ -106,6 +106,7 @@ Fall 2021
 |      | OUT-      | -       |
 
 **Step 5:** RGB LEDs
+
 ![RGB LEDs](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed_Helmut/images/LEDs.jpeg)
 | Mbed LPC1768 | RGB LED 1 | RGB LED 2 |
 |--------------|-----------|-----------|
