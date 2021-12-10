@@ -16,7 +16,7 @@ Fall 2021
 | Adafruit Control Panel | Function |
 | ----------------- | -------- |
 | Button 1 'B1' | Honk the horn |
-| Button 2 'B2' | Turn on the LED high-beams (blue) | 
+| Button 2 'B2' | Toggle the LED high-beams (blue) | 
 | Button 3 'B3'| Apply brakes - slow down the motor speed | 
 | Up Arrow 'B5' | Increase the forward speed of the motors |
 | Down Arrow 'B6' | Increase the speed of the motors (in reverse) and engage the back up camera |
