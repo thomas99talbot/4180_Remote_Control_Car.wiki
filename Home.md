@@ -94,8 +94,9 @@ Fall 2021
 | p28 (Serial TX) | RXI |
 
 **Step 4:** Class D Audio Amp and Speaker
+
 ![Audio Amplifier](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed_Helmut/images/MonoAudioAmp.jpg)
-| **Mbed** | **TPA2005D1** | **Speaker** |
+| LPC1768 | TPA2005D1 | Speaker |
 |------|-----------|---------|
 | P18  | IN+       |         |
 | GND  | IN-       |         |
@@ -105,10 +106,21 @@ Fall 2021
 |      | OUT-      | -       |
 
 **Step 5:** RGB LEDs
+![RGB LEDs](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed_Helmut/images/LEDs.jpeg)
+| Mbed LPC1768 | RGB LED 1 | RGB LED 2 |
+|--------------|-----------|-----------|
+| P25          | R         |           |
+| P26          | G         |           |
+| P19          | B         |           |
+| P24          |           | R         |
+| P23          |           | G         |
+| P20          |           | B         |
+| GND          | GND       | GND       |
 
 **Step 6:** LiDAR Sensors
+
 ![ToF Sensors](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed_Helmut/images/ToFSensor.jpg)
-| **Mbed** | **VL53L0X (Left)** | **VL53L0X (Right)** |
+| Mbed LPC1768 | VL53L0X (Left) | VL53L0X (Right) |
 |----------|--------------------|---------------------|
 | P9       | SCL                | SCL                 |
 | P10      | SDA                | SDA                 |
