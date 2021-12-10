@@ -55,6 +55,7 @@ Fall 2021
 ## Hardware Setup 
 
 ### Schematic
+![Schematic](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/Schematic.jpg)
 
 ### Hookup Guide for the Mbed LPC1768
 **Note:** The Hookup Guide for the Mbed should be completed before the "Software Setup on the Mbed LPC1768".
