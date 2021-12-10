@@ -173,7 +173,7 @@ The Raspberry Pi 4's red PWR light should turn on.
 
 **Step 5:** Place the Anker portable charger and the Pi 4 onto the Shadow Chasis with the Pi Camera facing the rear. 
 
-**Step 6:** Connect the Pi 4 to the Mbed LPC1768 using a USB 3.0 to mini USB cable. The Mbed LPC1768 will receive power as well as data over the USB cable. The Pi camera may need to be held vertically in place with tape. 
+**Step 6:** Connect the Pi 4 to the Mbed LPC1768 using a USB 3.0 to mini USB cable. The Mbed LPC1768 will receive power as well as data over the USB cable. The Pi camera may need to be held vertically in place with tape. When the "Software Setup on the Raspberry Pi 4" is complete, disconnect the Pi from the monitor, keyboard, and mouse. 
 ![](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/PiAndMbed.jpg)
 
 ## Software Setup 
