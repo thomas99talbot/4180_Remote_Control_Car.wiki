@@ -218,10 +218,14 @@ The script reads characters over the USB port by opening up "dev/ttyACM0". If th
 `sudo raspivid -o - -t 30000  -w 800 -h 600 --nopreview -fps 12 | cvlc -vvv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8080/}' :demux=h264`
 
 The "video_stream.sh" bash script is shown in the code above. It runs a command that pipes video stream output from the raspivid command.
--o is the output, set to none.
--t is the length of the video clip, set to 30000 ms (30 s).
--w and -h are the width and height of the video, 800 x 600 pixels.
+-o is the output, set to none. 
+
+-t is the length of the video clip, set to 30000 ms (30 s). 
+
+-w and -h are the width and height of the video, 800 x 600 pixels. 
+
 -fps is the frames per second for the video stream, a lower value like 12 should minimize dropouts. 
+
 | cvlc is a pipe that takes the output from the raspivid command and streams the video using an h264 encoding via real time streaming protocol (RTSP) over TCP.
 
 **Step 7:** Disconnect the Raspberry Pi 4's HDMI0 port from the monitor and leave the laptop connected to the Pi over VNC. **Return to Step 4 in "Hookup Guide for the Raspberry Pi 4".**
