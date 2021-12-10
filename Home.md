@@ -119,6 +119,7 @@ Fall 2021
 | P23          |           | G         |
 | P20          |           | B         |
 | GND          | GND       | GND       |
+
 Note: Attach a 370 Ohm resistor to each color input of the LEDs. 
 
 **Step 6:** LiDAR Sensors
