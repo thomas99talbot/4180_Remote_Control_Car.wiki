@@ -210,7 +210,7 @@ The Raspberry Pi 4's red PWR light should turn on.
 
 **Step 5:** Determine the Pi's IP address. If you are on the GT campus, connect to WiFi using GTother. If you are off campus, ensure that the Pi is on the same IP subnet as the laptop. In the Pi's terminal application type "ifconfig". The IP address is shown for the "wlan0" interface. 
 ![Pi IP address](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/FindingIPAddress.png) 
-In this example, the Pi's IPv4 address is 172.16.112.224. We will need this IP address later when connecting the Pi's backup camera video stream over VLC. 
+In this example, the Pi's IPv4 address is 172.16.112.224. Note that you will likely have a different IP address. We will need this IP address later when connecting the Pi's backup camera video stream over VLC. 
 
 **Step 6:** While the Pi is connected to a monitor, keyboard, and mouse, open [subprocess_backup_camp.py](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/subprocess_backup_cam.py) in the Thonny Python IDE and hit the green "Run" button. As seen in the image below. 
 ![](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/ThonnyIDE.png)
