@@ -57,7 +57,7 @@ Fall 2021
 ### Schematic
 
 ### Hookup Guide for the Mbed LPC1768
-**Note:** The Hookup Guide for the Mbed should be completed before the "Software Setup of the Mbed LPC1768".
+**Note:** The Hookup Guide for the Mbed should be completed before the "Software Setup on the Mbed LPC1768".
 
 **Step 1:** Assemble the Robot from the ECE4180 parts kit according to the tutorial at: https://www.youtube.com/watch?v=aJRYTqZu5OE.
 
@@ -137,7 +137,7 @@ Note: Attach a 370 Ohm resistor to each color input of the LEDs.
 
 Note: LiDAR sensors may need to be held in place with tape. 
 ### Hookup Guide for the Raspberry Pi 4 
-**Note:** The Hookup Guide for the Pi 4 should be completed before the "Software Setup of the Raspberry Pi 4". 
+**Note:** The Hookup Guide for the Pi 4 should be completed before the "Software Setup on the Raspberry Pi 4". 
 
 **Step 1:** Create a Linux 16 GB uSD Boot Disk and boot Raspberry Pi OS (Buster) on the Pi 4. At the time of this writing, the latest Raspberry Pi OS (Bullseye) does not support the picamera. A legacy OS (Buster) will need to be installed. 
 The easiest way to do this is by first installing [Raspberry Pi Imager](https://www.raspberrypi.com/software/). Then: 
