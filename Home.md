@@ -170,7 +170,8 @@ The Raspberry Pi 4's red PWR light should turn on.
 
 **Step 5:** Place the portable charger and the Pi 4 onto the Shadow Chasis with the Pi Camera facing the rear. 
 
-**Step 6:** Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. The Mbed LPC1678 will recieve power as well as data over the USB cable. insert image
+**Step 6:** Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. The Mbed LPC1678 will recieve power as well as data over the USB cable. 
+![](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/PiAndMbed.jpg)
 
 ## Software Setup 
 ### Software on the Mbed LPC1678 
