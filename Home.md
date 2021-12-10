@@ -177,7 +177,8 @@ The Raspberry Pi 4's red PWR light should turn on.
 
 ## Software Setup 
 ### Software on the Mbed LPC1768 
-**Instructions** Before connecting the Mbed to the Raspberry Pi 4, import this [project](https://github.com/thomas99talbot/4180_Remote_Control_Car/tree/mbed_Helmut/src) into your Mbed cloud compiler. Compile the [main.cpp](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed_Helmut/src/main.cpp) program to the Mbed. Unplug the Mbed from your PC, and connect it to the Pi using a USB 3.0 to mini USB cable. 
+**Instructions**: Before connecting the Mbed to the Raspberry Pi 4, import this [project](https://github.com/thomas99talbot/4180_Remote_Control_Car/tree/mbed_Helmut/src) into your Mbed cloud compiler. Compile the [main.cpp](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed_Helmut/src/main.cpp) program to the Mbed. Unplug the Mbed from your PC, and connect it to the Pi using a USB 3.0 to mini USB cable. 
+**Description of main.cpp:**
 * Thread 1 (Indicator): The RGB LEDs are managed using this thread.  Flags are set to determine the operating mode of the left and right LED.  For instance, when turning right, the right LED will flash to indicate a direction change.  The LEDs are also used to detect objects in the robot's blind spot.  
 * Thread 2 (Bluetooth): Commands from the Adafruit BLE are taken using this thread.  The control pad on the Bluefruit Connect app is used to send the following commands:
      * Button 1: Blow horn
