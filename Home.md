@@ -147,7 +147,7 @@ The easiest way to do this is by first installing [Raspberry Pi Imager](https://
 * Click on the Write button to begin writing data to the uSD Card.
 
 If you like to use a tool other than Raspberry Pi Imager to write to your uSD card, additional documentation can be found [here](https://www.raspberrypi.com/documentation/computers/getting-started.html). 
-Once you have written the Rapsberry Pi OS (Legacy) to your uSD card, insert the uSD card into the Pi's uSD card reader. 
+Once you have written the Raspberry Pi OS (Legacy) to your uSD card, insert the uSD card into the Pi's uSD card reader. 
 
 **Step 2:** With the **power turned off**, attach the Raspberry Pi Camera Module 2 to the Pi 4. 
 
