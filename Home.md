@@ -24,7 +24,7 @@ Fall 2021
 | Right Arrow 'B8' | Turn the car to the right and flash the right RGB LED (red) | 
 
 * The Raspberry Pi 4 connects to the Mbed over a USB serial port.
-* The Pi Camera will face backward on the car and connect to the Pi 4 via the CSI interface. When the user selects the down arrow on the Adafruit BLE control panel, the Pi Camera displays a 30-second video of the car’s rear surroundings sent over an RTSP video stream that can be viewed over VLC media player. 
+* The Pi Camera will face backward on the car and connect to the Pi 4 via the CSI interface. When the user selects the down arrow on the Adafruit BLE control panel, the Pi Camera displays a 30-second video of the car’s rear surroundings sent over an RTSP video stream that can be viewed on VLC media player. 
 
 ## Parts List 
 
