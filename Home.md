@@ -10,21 +10,22 @@ Fall 2021
 * The dual H-bridge drives the car wheels (with DC motors). 
 * The class D amplifier, speaker, and flash on Mbed are used to play horn tones. 
 * Two RGB LEDs on the left and right sides of the car serve as turn signals, daytime running lights, and blind-spot indicators. 
-* Two LiDAR sensors placed on the left and right sides of the car. An RGB LED that will light up orange when objects are detected within a certain threshold creates a blind-spot detection mechanism. 
+* Two LiDAR sensors are placed on the left and right sides of the car. An RGB LED that will turn green when objects are detected within 30 cm creates a blind-spot detection mechanism. 
 * The "Adafruit Bluefruit BLE" mobile app controls the robot according to the following control table. 
 
 | Adafruit Control Panel | Function |
 | ----------------- | -------- |
 | Button 1 'B1' | Honk the horn |
 | Button 2 'B2' | Turn on the LED high-beams (blue) | 
-| Button 3 'B3'| Apply brakes - slow down the motor speed and turn on the red brake lights | 
+| Button 3 'B3'| Apply brakes - slow down the motor speed | 
 | Up Arrow 'B5' | Increase speed of the motors |
-| Down Arrow 'B6' | Decrease the speed of the motors and engage the back up camera |
+| Down Arrow 'B6' | Increase the speed of the motors (in reverse) and engage the back up camera |
 | Left Arrow 'B7' | Turn the car to the left and flash the left RGB LED (red) | 
 | Right Arrow 'B8' | Turn the car to the right and flash the right RGB LED (red) | 
 
 * The Raspberry Pi 4 connects to the Mbed over a USB serial port.
-* The Pi Camera will face backward on the car and connect to the Pi 4 via the CSI interface. When the user selects the down arrow on the Adafruit BLE control panel, the Pi Camera will display a 30-second video of the car’s rear surroundings that is sent over an RTSP stream that can be viewed over VLC media player. 
+* The Pi Camera will face backward on the car and connect to the Pi 4 via the CSI interface. When the user selects the down arrow on the Adafruit BLE control panel, the Pi Camera displays a 30-second video of the car’s rear surroundings sent over an RTSP video stream that can be viewed over VLC media player. 
+
 ## Parts List 
 
 | Part | Quantity | 
