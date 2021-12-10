@@ -1,5 +1,5 @@
 # Bluetooth Remote Controlled Car 
-By Kelly Lord and Thomas Talbot  
+By [Kelly Lord](https://github.com/hlord2000) and [Thomas Talbot](https://github.com/thomas99talbot)  
 ECE4180-B  
 Fall 2021  
 ## Demonstration Video 
