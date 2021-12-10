@@ -232,8 +232,9 @@ The "video_stream.sh" bash script is shown in the code above. It runs a command 
   
 **Step 8:** When the remote control car is in reverse you can view the video stream of the backup camera from a laptop on the same IP subnet. To connect to the backup camera, open up VLC and select **File>Open Network...**. 
 
-Type in the network URL using the Pi's IP address found in Step 4. In this example the network URL of the Pi is "rtsp://172.16.112.24:8080/". 
-
+Type in the network URL using the Pi's IP address found in Step 4. In this example the network URL of the Pi is "rtsp://172.16.112.24:8080/". As shown in the image below. 
+![](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/VLCNetworkURL.png) 
+When the remote control car is in reverse, select **Open** for the network stream to the Pi's IP address. A 30-second backup camera video should display. There is roughly a 2-5 second time delay. 
 
 
 
