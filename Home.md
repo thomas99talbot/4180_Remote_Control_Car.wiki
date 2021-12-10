@@ -94,11 +94,28 @@ Fall 2021
 | p28 (Serial TX) | RXI |
 
 **Step 4:** Class D Audio Amp and Speaker
+![Audio Amplifier](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed_Helmut/images/MonoAudioAmp.jpg)
+| **Mbed** | **TPA2005D1** | **Speaker** |
+|------|-----------|---------|
+| P18  | IN+       |         |
+| GND  | IN-       |         |
+| Vout | PWR+      |         |
+| GND  | PWR-      |         |
+|      | OUT+      | +       |
+|      | OUT-      | -       |
 
 **Step 5:** RGB LEDs
 
 **Step 6:** LiDAR Sensors
-
+![ToF Sensors](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed_Helmut/images/ToFSensor.jpg)
+| **Mbed** | **VL53L0X (Left)** | **VL53L0X (Right)** |
+|----------|--------------------|---------------------|
+| P9       | SCL                | SCL                 |
+| P10      | SDA                | SDA                 |
+| Vin      | Vin                | Vin                 |
+| GND      | GND                | GND                 |
+| P11      | XSHUT              |                     |
+| P12      |                    | XSHUT               |
 ### Hookup Guide for the Raspberry Pi 4 
 **Step 1:** Create a Linux 16 GB uSD Boot Disk and boot Raspberry Pi OS (Buster) on the Pi 4. At the time of this writing, the latest Raspberry Pi OS (Bullseye) does not support the picamera module. A legacy OS (Buster) will need to be installed. 
 The easiest way to do this is by first installing [Raspberry Pi Imager](https://www.raspberrypi.com/software/). Then: 
@@ -139,7 +156,6 @@ The Raspberry Pi 4's red PWR light should turn on.
 **Step 6:** Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. The Mbed LPC1678 will recieve power as well as data over the USB cable. insert image
 
 ## Software Setup 
-### Software on the Mbed LPC1678 
 ### Software on the Mbed LPC1678 
 * Thread 1 (Indicator): The RGB LEDs are managed using this thread.  Flags are set to determine the operating mode of the left and right LED.  For instance, when turning right, the right LED will flash to indicate a direction change.  The LEDs are also used to detect objects in the robot's blind spot.  
 * Thread 2 (Bluetooth): Commands from the Adafruit BLE are taken using this thread.  The control pad on the Bluefruit Connect app is used to send the following commands:
