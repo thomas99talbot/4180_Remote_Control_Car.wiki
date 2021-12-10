@@ -44,7 +44,7 @@ Fall 2021
 |[Anker PowerCore 20010 Portable Charger](https://www.amazon.com/gp/product/B00X5RV14Y/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&th=1) | 1 | 
 |[Anker USB 3.0 to USB A cable](https://www.amazon.com/gp/product/B01A6F3WHG/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)| 1 | 
 | USB 3.0 to mini USB cable | 1 | 
-| jumper wires for mbed connections | ~25 | 
+| jumper wires for mbed connections | ~50 | 
 | [Raspberry Pi 4 Model B ](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)| 1 | 
 |[Raspberry Pi Camera Module 2](https://www.raspberrypi.com/products/camera-module-v2/) | 1 | 
 
