@@ -176,7 +176,7 @@ The Raspberry Pi 4's red PWR light should turn on.
 ![](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/PiAndMbed.jpg)
 
 ## Software Setup 
-### Software on the Mbed LPC1678 
+### Software on the Mbed LPC1768 
 * Thread 1 (Indicator): The RGB LEDs are managed using this thread.  Flags are set to determine the operating mode of the left and right LED.  For instance, when turning right, the right LED will flash to indicate a direction change.  The LEDs are also used to detect objects in the robot's blind spot.  
 * Thread 2 (Bluetooth): Commands from the Adafruit BLE are taken using this thread.  The control pad on the Bluefruit Connect app is used to send the following commands:
      * Button 1: Blow horn
