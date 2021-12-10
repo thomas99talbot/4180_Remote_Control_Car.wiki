@@ -163,7 +163,7 @@ Make sure the Pi's ribbon cable blue tab is facing the USB and Ethernet ports. A
 ![Powering On the Pi](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/PowerOnPi.jpg)
 The Raspberry Pi 4's red PWR light should turn on. 
 
-**Step 4:** Connect the Pi's HDMI0 port to an HDMI input on a monitor. Also connect a wireless mouse and a wireless keyboard as seen in the image below. 
+**Step 4:** Connect the Pi's HDMI0 port to an HDMI input on a monitor. Also, connect a wireless mouse and a wireless keyboard as seen in the image below. 
 ![Pi With Keyboard and Mouse](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/Pi%204%20with%20keyboardPower.jpg)   
 
 **Jump to the Software Setup on the Raspberry Pi 4**
