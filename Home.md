@@ -229,7 +229,7 @@ The "video_stream.sh" bash script is shown in the code above. It runs a command 
 
 | cvlc is a pipe that takes the output from the raspivid command and streams the video using an h264 encoding via real time streaming protocol (RTSP) over TCP.
 
-**Step 7:** Disconnect the Raspberry Pi 4's HDMI0 port from the monitor and leave the laptop connected to the Pi over VNC. **Return to Step 4 in "Hookup Guide for the Raspberry Pi 4".**
+**Step 7:** Disconnect the Raspberry Pi 4's HDMI0 port from the monitor. 
   
 **Step 8:** When the remote control car is in reverse you can view the video stream of the backup camera from a laptop on the same IP subnet. To connect to the backup camera, open up VLC and select **File>Open Network...**. 
 
