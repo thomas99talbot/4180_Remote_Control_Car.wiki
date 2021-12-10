@@ -47,6 +47,7 @@ Fall 2021
 | jumper wires for mbed connections | ~50 | 
 | [Raspberry Pi 4 Model B ](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)| 1 | 
 |[Raspberry Pi Camera Module 2](https://www.raspberrypi.com/products/camera-module-v2/) | 1 | 
+| 370 Ohm Resistors | 6 | 
 
 
 
