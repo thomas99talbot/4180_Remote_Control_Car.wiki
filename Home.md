@@ -129,13 +129,12 @@ Make sure the Pi's ribbon cable blue tab is facing the USB and Ethernet ports. A
 ![Powering On the Pi](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/PowerOnPi.jpg)
 The Raspberry Pi 4's red PWR light should turn on. 
 
-**Step 4:** Connect the Pi's HDMI0 port to an HDMI input on a monitor. Also connect a wireless mouse and a wireless keyboard.   
-Insert screenshot. 
+**Step 4:** Connect the Pi's HDMI0 port to an HDMI input on a monitor. Also connect a wireless mouse and a wireless keyboard as seen in the image below. 
+![Pi With Keyboard and Mouse](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/Pi%204%20with%20keyboardPower.jpg)   
+
 **Jump to the Software Setup on the Raspberry Pi 4**
 
 **Step 5:** Place the portable charger and the Pi 4 onto the Shadow Chasis with the Pi Camera facing the rear. 
-
-<insert image> 
 
 **Step 6:** Connect the Pi 4 to the Mbed LPC1678 using a USB 3.0 to mini USB cable. The Mbed LPC1678 will recieve power as well as data over the USB cable. insert image
 
