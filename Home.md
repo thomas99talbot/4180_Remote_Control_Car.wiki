@@ -143,7 +143,11 @@ The Raspberry Pi 4's red PWR light should turn on.
 * Thread x 
 ### Software Setup on the Raspberry Pi 4 
 
-**Step 1:** Before hooking up the Pi to the Remote Control Car Chasis, download the [serial_read.py](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/serial_read.py) to the Pi's SD card. You can use a USB stick to transfer the file over if the Pi's web browser is too slow. 
+**Step 1:** Before hooking up the Pi to the Remote Control Car Chasis, download the [subprocess_backup_cam.py](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/subprocess_backup_cam.py) script and the [video_stream.sh](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/video_stream.sh) bash script to the Pi's SD card. You can use a USB stick to transfer the file over if the Pi's web browser is too slow. 
+
+**Step 2:** On line 28 of the [subprocess_backup_cam.py](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/subprocess_backup_cam.py), ensure that the file path to the [video_stream.sh](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/RPCode/video_stream.sh) matches where you saved the video_stream.sh bash script on the Pi. See image below. 
+
+**Step 3:**
 
 **Step 2:** On the Pi 4, enable VNC (optional) and Camera interfaces on the Pi. To do this graphically:
 
