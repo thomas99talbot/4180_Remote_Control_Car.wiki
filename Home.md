@@ -9,14 +9,14 @@ Fall 2021
 
 * The dual H-bridge drives the car wheels (with DC motors). 
 * The class D amplifier, speaker, and flash on Mbed are used to play horn tones. 
-* Two RGB LEDs on the left and right sides of the car serve as turn signals, headlights, and blind-spot indicators. 
+* Two RGB LEDs on the left and right sides of the car serve as turn signals, daytime running lights, and blind-spot indicators. 
 * Two LiDAR sensors placed on the left and right sides of the car. An RGB LED that will light up orange when objects are detected within a certain threshold creates a blind-spot detection mechanism. 
 * The "Adafruit Bluefruit BLE" mobile app controls the robot according to the following control table. 
 
 | Adafruit Control Panel | Function |
 | ----------------- | -------- |
 | Button 1 'B1' | Honk the horn |
-| Button 2 'B2' | Turn on the front RGB LEDs headlights (white) | 
+| Button 2 'B2' | Turn on the LED high-beams (blue) | 
 | Button 3 'B3'| Apply brakes - slow down the motor speed and turn on the red brake lights | 
 | Up Arrow 'B5' | Increase speed of the motors |
 | Down Arrow 'B6' | Decrease the speed of the motors and engage the back up camera |
@@ -29,7 +29,7 @@ Fall 2021
 
 | Part | Quantity | 
 | ---- | ------- | 
-|[mbed LPC1678](https://os.mbed.com/platforms/mbed-LPC1768/) | 1 | 
+|[mbed LPC1768](https://os.mbed.com/platforms/mbed-LPC1768/) | 1 | 
 |[Robot Shadow Chasis](https://www.sparkfun.com/products/13301) | 1 | 
 |[65mm Rubber Robot Wheels](https://www.sparkfun.com/products/13259)| 1 |
 |[VL53L0X ToF Distance Sensors](https://www.adafruit.com/product/3317?gclid=Cj0KCQiAkZKNBhDiARIsAPsk0WjhluM8as9fckdYbHN2cLerca1Xcc_HjGisVqBdcyto2y1z2tljY9oaAvf_EALw_wcB) | 2 |
