@@ -222,7 +222,8 @@ The script reads characters over the USB port by opening up "/dev/ttyACM0". If t
 
 `sudo raspivid -o - -t 30000  -w 800 -h 600 --nopreview -fps 12 | cvlc -vvv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8080/}' :demux=h264`
 
-The "video_stream.sh" bash script is shown in the code above. It runs a command that pipes video stream output from the raspivid command.
+The "video_stream.sh" bash script is shown in the code above. It runs a command that pipes video stream output from the raspivid command. 
+
 -o is the output, set to none. 
 
 -t is the length of the video clip, set to 30000 ms (30 s). 
@@ -237,7 +238,7 @@ The "video_stream.sh" bash script is shown in the code above. It runs a command 
   
 **Step 8:** When the remote control car is in reverse you can view the video stream of the backup camera from a laptop on the same IP subnet. To connect to the backup camera, open up VLC and select **File>Open Network...**. 
 
-Type in the network URL using the Pi's IP address found in Step 4. In this example, the network URL of the Pi is "rtsp://172.16.112.24:8080/". As shown in the image below. 
+Type in the network URL "rtsp://pi_ip_address:8080/" using the Pi's IP address found in Step 4. In this example, the network URL of the Pi is "rtsp://172.16.112.24:8080/". As shown in the image below. 
 ![](https://github.com/thomas99talbot/4180_Remote_Control_Car/blob/mbed/VLCNetworkURL.png) 
 When the remote control car is in reverse, select **Open** for the network stream to the Pi's IP address. A 30-second backup camera video with a 2-5 second time delay should display on the laptop. 
 
