@@ -3,6 +3,7 @@ By [Kelly Lord](https://github.com/hlord2000) and [Thomas Talbot](https://github
 ECE4180-B  
 Fall 2021  
 ## Demonstration Video 
+[YouTube](https://youtu.be/_MT6d9xN1Pg)
 ## Description
 
 * We built a Bluetooth-controlled vehicle with blind-spot detection, horn, LED light features, and a backup camera. The Adafruit BLE Module sends commands to the Mbed microcontroller to control a car built using the robot wheels and assembly in the 4180 parts kit. 
